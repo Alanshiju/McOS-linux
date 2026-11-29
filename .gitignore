@@ -1,0 +1,37 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Archives, game binaries, and modpack bundles (never distribute copyrighted/third-party artifacts)
+*.jar
+*.mrpack
+*.zip
+*.tar
+*.tar.*
+*.zst
+*.AppImage
+
+# Local launcher & user runtime directories
+.minecraft/
+mcos-libs/
+build_mrpack.py
+launchers/
+backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+mcos-launch.sh
+mcos-last-crash*.txt
+mcos-scan.log
+mcos-session.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env

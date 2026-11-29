@@ -1,0 +1,20 @@
+[package]
+name = "mcos-launcher"
+version = "0.3.0"
+edition = "2021"
+description = "Ultra-lightweight fullscreen console frontend and session harness for McOS-linux"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["glow", "x11", "default_fonts"] }
+egui_extras = { version = "0.31", default-features = false, features = ["file", "image"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
