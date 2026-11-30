@@ -553,12 +553,13 @@ pub fn probe_standard_backends(cfg: &LauncherConfig) -> Vec<DetectedBackend> {
     );
     let prism_exec = prism_nat.or(prism_fp);
 
-    let (mmc_nat, _) = resolve_standard_launcher(
+    let (mmc_nat, mmc_fp) = resolve_standard_launcher(
         &["multimc", "MultiMC"],
         &["/usr/bin/multimc", "/opt/multimc/MultiMC"],
         &["multimc"],
         "org.multimc.MultiMC",
     );
+    let mmc_exec = mmc_nat.or(mmc_fp);
 
     let (off_nat, off_fp) = resolve_standard_launcher(
         &["minecraft-launcher"],
