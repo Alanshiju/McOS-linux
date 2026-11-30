@@ -9,6 +9,28 @@ Compatible with major Minecraft: Java Edition launchers including **Prism Launch
 
 ---
 
+## Demo
+
+
+https://github.com/user-attachments/assets/52f3af37-4cf4-4a39-b8a4-a23cf1fb6070
+
+
+## Screenshots
+
+| Console UI — Games & Telemetry | Per-Instance Performance Overrides |
+| :---: | :---: |
+| ![Hero Console View 1](docs/screenshots/Hero%20Console%20View1.png) | ![Hero Console View 2](docs/screenshots/Hero%20Console%20View2.png) |
+
+| Active Profile Selection | Embedded Terminal (~195 MB Footprint) |
+| :---: | :---: |
+| ![Hero Console View 3](docs/screenshots/Hero%20Console%20View3.png) | ![Embedded Terminal & Low-RAM Footprint](docs/screenshots/Embedded%20Terminal%20%26%20Low-RAM%20Footprint.png) |
+
+| Universal Launcher Detection |
+| :---: |
+| ![Settings & Universal Launcher Detection](docs/screenshots/Settings%20%26%20Universal%20Launcher%20Detection.png) |
+
+
+
 ## Table of Contents
 
 - [Overview & Philosophy](#overview--philosophy)
